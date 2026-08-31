@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shakil Abdul — Premium websites for local businesses</title>
+<meta name="description" content="Hand-built, high-end websites for local UK businesses. See recent work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0d; --bg2:#111114; --card:#151518; --line:#26262b;
+    --ink:#f4f2ee; --muted:#a5a29b; --accent:#e6b566; --accent2:#c9903f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  a{color:inherit}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(11,11,13,.7);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+  header.stuck{border-color:var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{font-family:Fraunces,serif;font-weight:600;font-size:19px;letter-spacing:.2px}
+  .brand span{color:var(--accent)}
+  .nav a.cta{border:1px solid var(--accent2);color:var(--accent);padding:9px 18px;border-radius:999px;font-size:14px;font-weight:500;text-decoration:none;transition:background .2s,color .2s}
+  .nav a.cta:hover{background:var(--accent);color:#1a1408}
+
+  .hero{padding:96px 0 64px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:22px}
+  h1{font-family:Fraunces,serif;font-weight:500;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.04;letter-spacing:-.5px}
+  h1 em{font-style:italic;color:var(--accent)}
+  .lede{margin-top:26px;max-width:620px;font-size:1.075rem;color:var(--muted)}
+  .points{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;color:var(--muted)}
+  .points b{color:var(--ink);font-weight:500}
+  .points .dot{color:var(--accent);margin-right:8px}
+
+  section{padding:72px 0}
+  .kicker{font-family:Fraunces,serif;font-size:1.9rem;font-weight:500;letter-spacing:-.3px}
+  .sub{color:var(--muted);margin-top:10px;max-width:560px}
+
+  .grid{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;display:block;transition:transform .25s ease,border-color .25s ease}
+  .card:hover{transform:translateY(-4px);border-color:var(--accent2)}
+  .shot{aspect-ratio:16/10;overflow:hidden;background:#000;border-bottom:1px solid var(--line)}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s ease}
+  .card:hover .shot img{transform:scale(1.04)}
+  .meta{padding:20px 22px 22px}
+  .meta .trade{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .meta .name{font-family:Fraunces,serif;font-size:1.28rem;margin-top:6px}
+  .meta .desc{color:var(--muted);font-size:14px;margin-top:8px}
+  .meta .view{margin-top:14px;font-size:13.5px;color:var(--ink);font-weight:500}
+  .meta .view::after{content:" \2192";color:var(--accent)}
+
+  .how{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .step .n{font-family:Fraunces,serif;color:var(--accent);font-size:1.5rem}
+  .step h3{font-size:1.05rem;margin:8px 0 6px;font-weight:600}
+  .step p{color:var(--muted);font-size:14px}
+  .price{margin-top:40px;padding:26px 28px;background:var(--card);border:1px solid var(--line);border-radius:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px}
+  .price .big{font-family:Fraunces,serif;font-size:1.6rem}
+  .price .big b{color:var(--accent)}
+  .price .fine{color:var(--muted);font-size:14px}
+
+  .contact{text-align:center}
+  .contact .kicker{font-size:2.1rem}
+  .contact a.mail{display:inline-block;margin-top:26px;background:var(--accent);color:#1a1408;padding:15px 34px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;transition:background .2s}
+  .contact a.mail:hover{background:#f0c987}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:13px;text-align:center}
+
+  @media(max-width:760px){
+    .grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .hero{padding:64px 0 48px}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <div class="brand">Shakil <span>Abdul</span></div>
+    <a class="cta" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Websites for local businesses &middot; West Midlands</div>
+    <h1>High-end websites,<br>built to make you <em>look expensive.</em></h1>
+    <p class="lede">I design and build fast, modern, properly-crafted websites for local
+    trades and clinics &mdash; the sort of site an agency charges two or three grand for.
+    Everything hand-built, mobile-first, and made to turn a Google search into a phone call.</p>
+    <div class="points">
+      <span><span class="dot">&bull;</span><b>Hand-coded</b>, not a template</span>
+      <span><span class="dot">&bull;</span><b>Live in days</b>, not weeks</span>
+      <span><span class="dot">&bull;</span><b>You own it</b> &mdash; no lock-in</span>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Recent work</div>
+    <p class="sub">Real, live sites built for local businesses. Click any one to open it.</p>
+    <div class="grid">
+
+      <a class="card" href="https://shakilabdul81-max.github.io/latin-king-detailing/" target="_blank" rel="noopener">
+        <div class="shot"><img src="shots/latin-king-detailing.jpg" alt="Latin King Detailing website" loading="lazy"></div>
+        <div class="meta">
+          <div class="trade">Car detailing</div>
+          <div class="name">Latin King Detailing</div>
+          <div class="desc">Cinematic dark theme, drag-to-compare before/after, animated stats, live quote CTA.</div>
+          <div class="view">View the site</div>
+        </div>
+      </a>
+
+      <a class="card" href="https://shakilabdul81-max.github.io/select-plastering/" target="_blank" rel="noopener">
+        <div class="shot"><img src="shots/select-plastering.jpg" alt="Select Plastering Solutions website" loading="lazy"></div>
+        <div class="meta">
+          <div class="trade">Plastering</div>
+          <div class="name">Select Plastering Solutions</div>
+          <div class="desc">Warm, confident finish. Finished-work gallery, coverage map, rotating reviews.</div>
+          <div class="view">View the site</div>
+        </div>
+      </a>
+
+      <a class="card" href="https://shakilabdul81-max.github.io/coffey-decorators/" target="_blank" rel="noopener">
+        <div class="shot"><img src="shots/coffey-decorators.jpg" alt="Coffey Decorators website" loading="lazy"></div>
+        <div class="meta">
+          <div class="trade">Painter &amp; decorator</div>
+          <div class="name">Coffey Decorators</div>
+          <div class="desc">Clean teal palette, project showcase, four-step process, one-tap call.</div>
+          <div class="view">View the site</div>
+        </div>
+      </a>
+
+      <a class="card" href="https://shakilabdul81-max.github.io/shakespeares-autos/" target="_blank" rel="noopener">
+        <div class="shot"><img src="shots/shakespeares-autos.jpg" alt="Shakespeare's Autos website" loading="lazy"></div>
+        <div class="meta">
+          <div class="trade">Mobile mechanic</div>
+          <div class="name">Shakespeare's Autos</div>
+          <div class="desc">Bold, trustworthy blue. Services grid, coverage postcodes, book-a-callout CTA.</div>
+          <div class="view">View the site</div>
+        </div>
+      </a>
+
+      <a class="card" href="https://shakilabdul81-max.github.io/ace-valeting/" target="_blank" rel="noopener">
+        <div class="shot"><img src="shots/ace-valeting.jpg" alt="Ace Mobile Car Valeting website" loading="lazy"></div>
+        <div class="meta">
+          <div class="trade">Mobile valeting</div>
+          <div class="name">Ace Mobile Car Valeting</div>
+          <div class="desc">Fresh green, package pricing cards, before/after slider, mobile-first booking.</div>
+          <div class="view">View the site</div>
+        </div>
+      </a>
+
+      <a class="card" href="https://shakilabdul81-max.github.io/loving-paws/" target="_blank" rel="noopener">
+        <div class="shot"><img src="shots/loving-paws.jpg" alt="Loving Paws Salon website" loading="lazy"></div>
+        <div class="meta">
+          <div class="trade">Dog grooming</div>
+          <div class="name">Loving Paws Salon</div>
+          <div class="desc">Soft rose-pink, warm photography, service menu, easy appointment request.</div>
+          <div class="view">View the site</div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">01</div>
+        <h3>You tell me about the business</h3>
+        <p>Services, area you cover, a few photos, your phone number. A quick chat, that's it.</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <h3>I build a site with your name on it</h3>
+        <p>You see the real thing &mdash; your business, your colours &mdash; before you decide anything.</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <h3>It goes live and I look after it</h3>
+        <p>Hosting, updates, any changes you want. You own the site &mdash; stop whenever you like.</p>
+      </div>
+    </div>
+    <div class="price">
+      <span class="big"><b>&pound;199</b> to set up</span>
+      <span class="big" style="color:var(--muted)">+ &pound;25 / month</span>
+      <span class="fine">hosting, updates and changes included &middot; no contract &middot; introductory rate while I build my West Midlands portfolio</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="kicker">Like what you see?</div>
+    <p class="sub" style="margin:10px auto 0">Reply to my message, or drop me a line and I'll put a site together with your business on it &mdash; no cost to look.</p>
+    <a class="mail" href="mailto:shakilabdul81@gmail.com?subject=Website%20enquiry">Email me</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Shakil Abdul &middot; hand-built websites for local businesses &middot; West Midlands, UK</div>
+</footer>
+
+<script>
+  var hdr=document.getElementById('hdr');
+  addEventListener('scroll',function(){hdr.classList.toggle('stuck',scrollY>8)},{passive:true});
+</script>
+</body>
+</html>
